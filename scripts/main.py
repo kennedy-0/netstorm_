@@ -37,7 +37,7 @@ print(ROJO + "GitHub: https://github.com/kennedy-0" + RESET)
 # Configurações do Alvo
 TARGET_URL = str(input(ROJO + "Digite a URL do alvo: " + RESET))
 
-THREADS_COUNT = 10000               # Quantidade de threads simultâneas
+THREADS_COUNT = 1000                # Quantidade de threads simultâneas
 REQUEST_COUNT = 1000000             # Requisições por thread
 
 # Lista de User-Agents para evitar bloqueios simples por assinatura de navegador
