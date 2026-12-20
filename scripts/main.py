@@ -75,7 +75,7 @@ def start_attack():
         threads.append(t)
         t.start()
         
-    print("Ataque em execução. Pressione Ctrl+C para parar.")
+    print("Ataque em execução. Pressione Ctrl+Z para parar.")
     
     try:
         while True:
