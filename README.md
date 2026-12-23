@@ -134,29 +134,11 @@ Antes de instalar, certifique-se de possuir:
 
 ## 📥 Instalação
 
-### 1. Instale as dependências
-
-No Arch Linux ou CachyOS:
-
-```bash
-sudo pacman -S --needed git python python-pip
-```
-
-### 2. Clone o repositório
+### 1. Clone o repositório
 
 ```bash
 git clone https://github.com/kennedy-0/netstorm_.git
-```
-
-### 3. Entre no diretório
-
-```bash
 cd netstorm_
-```
-
-### 4. Execute o instalador
-
-```bash
 bash Install.sh
 ```
 
