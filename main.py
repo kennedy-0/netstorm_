@@ -30,7 +30,7 @@ print(RESET)
 
 
 print(ROJO + """╔══════════════════════════════╗
-║          REDSTORM            ║
+║          NETSTORM            ║
 ║       CYBER WANDERER         ║
 ╚══════════════════════════════╝""" + RESET)
 print(ROJO + "GitHub: https://github.com/kennedy-0" + RESET)
